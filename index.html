@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Pizza Time Order Form</title>
+    <style>
+        body {
+            color: white;
+            font-family: Georgia, serif;
+            background: #141414;
+            padding: 16px;
+        }
+
+        h1 {
+            text-align: left;
+            font-size: 3rem;
+            margin-bottom: 1rem;
+            color: #ffffff;
+        }
+
+        a {
+            color: #ffffff;
+            text-decoration: underline;
+        }
+
+        .pizza-img {
+            width: 300px;
+            border-radius: 0.5rem;
+        }
+
+        .image-container {
+            background-color: #12ee56;
+            color: white;
+            padding: 1rem;
+            border-radius: 1rem;
+            display: inline-block;
+            margin: 1rem 0;
+        }
+        .container {
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+        }
+        
+        .form-container {
+            background-color: #141414;
+            padding: 1rem;
+            border-radius: 1rem;
+            max-width: 400px;
+            margin-left: 0;
+            margin-right: 0;
+            color: white;
+            text-align: left;
+        }
+
+        form {
+            background-color: #1a1a1a;
+            text-align: left;
+            margin-top: 1rem;
+            font-size: 1.5rem;
+        }
+
+        input[type="text"] {
+            padding: 0.5rem;
+            font-size: 1rem;
+            margin-left: 0.5rem;
+        }
+
+        button {
+            display: block;
+            margin-top: 16px;
+            background: #ffffff;
+            color: #000000;
+            border: none;
+            border-radius: 1px;
+            font-size: 1rem;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #ffffff;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <h1>Pizza Time 🍕😎</h1>
+        <p>
+            <a href="https://google.com/search?q=order+pizza"
+                style="color: white; text-decoration:underline; font-size: 1.2rem;">
+                See the full menu
+            </a>
+        </p>
+        <div class="image-container">
+            <img src="pizza.jpg" alt="Delicious Pizza" class="pizza-img">
+        </div>
+        <div class="form-container">
+            <form action="http://requestbin.whapi.cloud/19iv8qd1" method="POST">
+                <label for="name">Enter your name:</label>
+
+
+                <input type="text" id="name" name="name" required><br>
+                <button type="submit">Order my pizza</button>
+            </form>
+        </div>
+    </div>
+</body>
+
+</html>
